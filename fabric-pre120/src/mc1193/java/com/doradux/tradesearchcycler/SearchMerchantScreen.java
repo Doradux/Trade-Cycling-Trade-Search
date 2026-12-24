@@ -488,7 +488,13 @@ public final class SearchMerchantScreen extends MerchantScreen {
             GuiComponent.fill(g, getX(), getY(), getX() + getWidth(), getY() + getHeight(), background);
             if (chosen) GuiComponent.fill(g, getX(), getY(), getX() + 2, getY() + getHeight(), ACCENT);
             if (entryLocked(book)) palette.renderGray(g, book.icon(), getX() + 3, getY() + 2);
-            else Minecraft.getInstance().getItemRenderer().renderAndDecorateItem(book.icon(), getX() + 3, getY() + 2);
+            else {
+                var renderer = Minecraft.getInstance().getItemRenderer();
+                float previousOffset = renderer.blitOffset;
+                renderer.blitOffset = 400.0F;
+                try { renderer.renderAndDecorateItem(book.icon(), getX() + 3, getY() + 2); }
+                finally { renderer.blitOffset = previousOffset; }
+            }
             String title = font.plainSubstrByWidth(book.label(), getWidth() - (entryLocked(book) ? 40 : 28));
             if (!title.equals(book.label())) title = font.plainSubstrByWidth(book.label(), getWidth() - (entryLocked(book) ? 47 : 35)) + "…";
             font.draw(g, title, getX() + 23, getY() + 2, entryLocked(book) ? 0xFFB1B1B1 : chosen ? ACCENT : INK);
