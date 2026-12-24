@@ -2,7 +2,7 @@ plugins {
     id 'fabric-loom' version '1.7.4'
 }
 group = 'com.doradux.tradesearchcycler'
-version = '1.2.0'
+version = '1.2.1'
 def targets = [
     '1.20.5': [dependency:'TEg4Zwjn', modmenu:'10.0.0', minimum:'1.20.5-1.0.11', jdk:21],
     '1.20.6': [dependency:'pCRH0GhH', modmenu:'10.0.0', minimum:'1.20.6-1.0.11', jdk:21]

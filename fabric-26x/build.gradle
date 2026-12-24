@@ -2,7 +2,7 @@ plugins {
     id 'net.fabricmc.fabric-loom' version '1.17.21'
 }
 group = 'com.doradux.tradesearchcycler'
-version = '1.2.0'
+version = '1.2.1'
 def mc = providers.gradleProperty('mc').getOrElse('26.1.2')
 def targets = [
     '26.1':   [upstream: 'xWYUI8bE', tc: '1.0.23+26.1.2', menu: '18.0.2', loader: '0.18.4'],

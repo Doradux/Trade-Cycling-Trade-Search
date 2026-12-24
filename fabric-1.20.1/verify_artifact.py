@@ -4,10 +4,10 @@ from zipfile import ZipFile
 import hashlib, json, struct
 
 project = Path(__file__).resolve().parent
-jar_path = project / "build/libs/trade-cycling-enchantment-search-fabric-1.20.1-1.2.0.jar"
+jar_path = project / "build/libs/trade-cycling-enchantment-search-fabric-1.20.1-1.2.1.jar"
 with ZipFile(jar_path) as jar:
     mod = json.loads(jar.read("fabric.mod.json"))
-    assert mod["id"] == "trade_search_cycler" and mod["version"] == "1.2.0"
+    assert mod["id"] == "trade_search_cycler" and mod["version"] == "1.2.1"
     assert mod["environment"] == "client" and mod["depends"]["minecraft"] == "1.20.1"
     assert "trade_cycling" in mod["depends"]
     assert jar.read(mod["icon"]) == (project.parent / "src/main/resources/logo.png").read_bytes()

@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '[7.0.29,8.0)'
 }
 group = 'com.doradux.tradesearchcycler'
-version = '1.2.0'
+version = '1.2.1'
 base { archivesName = 'trade-cycling-enchantment-search-forge-1.21.11' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 minecraft {

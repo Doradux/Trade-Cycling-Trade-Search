@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.148'
 }
 group = 'com.doradux.tradesearchcycler'
-version = '1.2.0'
+version = '1.2.1'
 def mc = providers.gradleProperty('mc').getOrElse('26.1.2')
 def targets = [
     '26.1': [loader: '26.1.0.19-beta', upstream: 'nPBBou4F', tc: '1.0.23+26.1.2'],

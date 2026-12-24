@@ -4,11 +4,11 @@ from zipfile import ZipFile
 import hashlib, json, struct, tomllib
 
 project = Path(__file__).resolve().parent
-jar_path = project / "build/libs/trade-cycling-enchantment-search-forge-1.21.11-1.2.0.jar"
+jar_path = project / "build/libs/trade-cycling-enchantment-search-forge-1.21.11-1.2.1.jar"
 with ZipFile(jar_path) as jar:
     metadata = tomllib.loads(jar.read("META-INF/mods.toml").decode())
     mod = metadata["mods"][0]
-    assert mod["modId"] == "trade_search_cycler" and mod["version"] == "1.2.0"
+    assert mod["modId"] == "trade_search_cycler" and mod["version"] == "1.2.1"
     deps = {d["modId"]: d for d in metadata["dependencies"]["trade_search_cycler"]}
     assert deps["minecraft"]["versionRange"] == "[1.21.11]"
     assert deps["trade_cycling"]["versionRange"] == "[1.21.11-1.0.23,)"

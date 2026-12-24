@@ -2,7 +2,7 @@ plugins {
     id 'fabric-loom' version '1.17.21'
 }
 group = 'com.doradux.tradesearchcycler'
-version = '1.2.0'
+version = '1.2.1'
 def mc = providers.gradleProperty('mc').getOrElse('1.21.11')
 if (!(mc in ['1.21.11'])) throw new GradleException("Unsupported Minecraft version: " + mc)
 base { archivesName = 'trade-cycling-enchantment-search-fabric-' + mc }

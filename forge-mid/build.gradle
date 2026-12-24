@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '[7.0.29,8.0)'
 }
 group = 'com.doradux.tradesearchcycler'
-version = '1.2.0'
+version = '1.2.1'
 def mc = providers.gradleProperty('mc').getOrElse('1.21.10')
 if (!(mc in ['1.21.6','1.21.7','1.21.8','1.21.9','1.21.10'])) throw new GradleException('Unsupported target '+mc)
 def target = new groovy.json.JsonSlurper().parse(file('../docs/forge-targets.json'))[mc]

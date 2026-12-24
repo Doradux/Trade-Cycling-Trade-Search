@@ -41,7 +41,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: fabric-1.20.1
-          path: fabric-1.20.1/build/libs/trade-cycling-enchantment-search-fabric-1.20.1-1.2.0.jar
+          path: fabric-1.20.1/build/libs/trade-cycling-enchantment-search-fabric-1.20.1-1.2.1.jar
           if-no-files-found: error
   fabric-1-21-1:
     strategy:
@@ -65,7 +65,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: fabric-${{ matrix.mc }}
-          path: fabric-1.21.1/build/libs/trade-cycling-enchantment-search-fabric-${{ matrix.mc }}-1.2.0.jar
+          path: fabric-1.21.1/build/libs/trade-cycling-enchantment-search-fabric-${{ matrix.mc }}-1.2.1.jar
           if-no-files-found: error
   neoforge-1-21-1:
     runs-on: ubuntu-latest
@@ -83,7 +83,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: neoforge-1.21.1
-          path: neoforge-1.21.1/build/libs/trade-cycling-enchantment-search-neoforge-1.21.1-1.2.0.jar
+          path: neoforge-1.21.1/build/libs/trade-cycling-enchantment-search-neoforge-1.21.1-1.2.1.jar
           if-no-files-found: error
   fabric-legacy:
     strategy:
@@ -105,7 +105,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: fabric-${{ matrix.mc }}
-          path: fabric-legacy/build/libs/trade-cycling-enchantment-search-fabric-${{ matrix.mc }}-1.2.0.jar
+          path: fabric-legacy/build/libs/trade-cycling-enchantment-search-fabric-${{ matrix.mc }}-1.2.1.jar
           if-no-files-found: error
   forge-1-21-1:
     runs-on: ubuntu-latest
@@ -123,7 +123,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: forge-1.21.1
-          path: forge-1.21.1/build/libs/trade-cycling-enchantment-search-forge-1.21.1-1.2.0.jar
+          path: forge-1.21.1/build/libs/trade-cycling-enchantment-search-forge-1.21.1-1.2.1.jar
           if-no-files-found: error
   fabric-components:
     strategy:
@@ -145,7 +145,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: fabric-${{ matrix.mc }}
-          path: fabric-components/build/libs/trade-cycling-enchantment-search-fabric-${{ matrix.mc }}-1.2.0.jar
+          path: fabric-components/build/libs/trade-cycling-enchantment-search-fabric-${{ matrix.mc }}-1.2.1.jar
           if-no-files-found: error
   fabric-1-21-11:
     runs-on: ubuntu-latest
@@ -165,7 +165,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: fabric-1.21.11
-          path: fabric-1.21.11/build/libs/trade-cycling-enchantment-search-fabric-1.21.11-1.2.0.jar
+          path: fabric-1.21.11/build/libs/trade-cycling-enchantment-search-fabric-1.21.11-1.2.1.jar
           if-no-files-found: error
   neoforge-1-21-11:
     runs-on: ubuntu-latest
@@ -185,7 +185,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: neoforge-1.21.11
-          path: neoforge-1.21.11/build/libs/trade-cycling-enchantment-search-neoforge-1.21.11-1.2.0.jar
+          path: neoforge-1.21.11/build/libs/trade-cycling-enchantment-search-neoforge-1.21.11-1.2.1.jar
           if-no-files-found: error
   forge-1-21-11:
     runs-on: ubuntu-latest
@@ -205,7 +205,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: forge-1.21.11
-          path: forge-1.21.11/build/libs/trade-cycling-enchantment-search-forge-1.21.11-1.2.0.jar
+          path: forge-1.21.11/build/libs/trade-cycling-enchantment-search-forge-1.21.11-1.2.1.jar
           if-no-files-found: error
   fabric-26x:
     strategy:
@@ -229,7 +229,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: fabric-${{ matrix.mc }}
-          path: fabric-26x/build/libs/trade-cycling-enchantment-search-fabric-${{ matrix.mc }}-1.2.0.jar
+          path: fabric-26x/build/libs/trade-cycling-enchantment-search-fabric-${{ matrix.mc }}-1.2.1.jar
           if-no-files-found: error
   neoforge-26x:
     strategy:
@@ -253,5 +253,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: neoforge-${{ matrix.mc }}
-          path: neoforge-26x/build/libs/trade-cycling-enchantment-search-neoforge-${{ matrix.mc }}-1.2.0.jar
+          path: neoforge-26x/build/libs/trade-cycling-enchantment-search-neoforge-${{ matrix.mc }}-1.2.1.jar
           if-no-files-found: error
