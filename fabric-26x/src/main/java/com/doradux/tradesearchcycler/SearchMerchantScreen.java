@@ -187,6 +187,13 @@ public final class SearchMerchantScreen extends MerchantScreen {
     }
 
     @Override
+    public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+        width = imageWidth + 2 * leftPos;
+        try { super.extractBackground(graphics, mouseX, mouseY, partialTick); }
+        finally { width = actualWidth; }
+    }
+
+    @Override
     public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
         // 1.20.1 MerchantScreen recalculates its centre in render/renderBg instead of using leftPos.
         // Give only vanilla rendering the corresponding virtual width; restore before Forge/JEI events.
