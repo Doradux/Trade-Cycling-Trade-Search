@@ -118,17 +118,18 @@ final class TradeCatalog {
         ItemStack icon = ItemStackTemplate.CODEC.parse(ops, data.get("gives")).result().orElseThrow().create();
         if (icon.isEmpty()) return;
         JsonObject enchantRandomly = null, enchantFixed = null, potionRandom = null;
-        var modifiers = data.get("given_item_modifiers");
-        if (modifiers != null && modifiers.isJsonArray()) for (var value : modifiers.getAsJsonArray()) {
-            if (!value.isJsonObject()) { uncertain = true; continue; }
-            var fn = value.getAsJsonObject();
-            String type = string(fn.get("function"));
+        JsonElement modifiers = data.has("given_item_modifier") ? data.get("given_item_modifier") : data.get("given_item_modifiers");
+        List<JsonObject> functions = new ArrayList<>();
+        if (modifiers != null && !modifiers.isJsonNull() && !collectModifiers(modifiers, functions, 0)) uncertain = true;
+        for (var fn : functions) {
+            String type = string(fn.has("type") ? fn.get("type") : fn.get("function"));
             if (type.startsWith("minecraft:")) type = type.substring(10);
-            if (fn.has("conditions") && !fn.getAsJsonArray("conditions").isEmpty()) uncertain = true;
+            if ((fn.has("conditions") && fn.get("conditions").isJsonArray() && !fn.getAsJsonArray("conditions").isEmpty())
+                    || (fn.has("condition") && !fn.get("condition").isJsonNull())) uncertain = true;
             switch (type) {
                 case "enchant_randomly" -> enchantRandomly = fn;
                 case "set_enchantments" -> enchantFixed = fn;
-                case "exploration_map" -> icon = new ItemStack(Items.FILLED_MAP);
+                case "exploration_map" -> { if (icon.is(Items.MAP)) icon = new ItemStack(Items.FILLED_MAP); }
                 case "set_name" -> {
                     var name = fn.get("name");
                     Component text = name != null && name.isJsonObject() && name.getAsJsonObject().has("translate")
@@ -178,13 +179,46 @@ final class TradeCatalog {
         }
         add(out, entry(offer(cost, additional, icon), level, null));
     }
+    private static boolean collectModifiers(JsonElement value, List<JsonObject> out, int depth) {
+        if (depth > 8) return false;
+        if (value.isJsonArray()) {
+            boolean ok = true;
+            for (var element : value.getAsJsonArray()) if (!collectModifiers(element, out, depth + 1)) ok = false;
+            return ok;
+        }
+        if (!value.isJsonObject()) return false;
+        var fn = value.getAsJsonObject();
+        String type = string(fn.has("type") ? fn.get("type") : fn.get("function"));
+        if (type.startsWith("minecraft:")) type = type.substring(10);
+        if (type.equals("sequence") && fn.has("functions")) {
+            boolean ok = !((fn.has("conditions") && fn.get("conditions").isJsonArray() && !fn.getAsJsonArray("conditions").isEmpty())
+                    || (fn.has("condition") && !fn.get("condition").isJsonNull()));
+            return collectModifiers(fn.get("functions"), out, depth + 1) && ok;
+        }
+        out.add(fn);
+        return true;
+    }
     private static MerchantOffer offer(ItemCost cost, Optional<ItemCost> additional, ItemStack icon) {
         return new MerchantOffer(cost, additional, icon.copy(), 1, 0, 0f);
     }
     private static int count(JsonElement v) {
         if (v == null || v.isJsonNull()) return 1;
         if (v.isJsonPrimitive() && v.getAsJsonPrimitive().isNumber()) return Math.max(1, v.getAsInt());
-        if (v.isJsonObject() && v.getAsJsonObject().has("min")) return count(v.getAsJsonObject().get("min"));
+        if (v.isJsonObject()) {
+            var obj = v.getAsJsonObject();
+            if (obj.has("min")) return count(obj.get("min"));
+            if (obj.has("inputs") && obj.get("inputs").isJsonArray()) {
+                int sum = 0;
+                for (var item : obj.getAsJsonArray("inputs")) {
+                    if (item.isJsonPrimitive() && item.getAsJsonPrimitive().isNumber()) sum += Math.max(0, item.getAsInt());
+                    else if (item.isJsonObject() && item.getAsJsonObject().has("min")) {
+                        var min = item.getAsJsonObject().get("min");
+                        if (min.isJsonPrimitive() && min.getAsJsonPrimitive().isNumber()) sum += Math.max(0, min.getAsInt());
+                    }
+                }
+                return Math.max(1, sum);
+            }
+        }
         return 1;
     }
     private static String string(JsonElement v) {
@@ -209,14 +243,15 @@ final class TradeCatalog {
         if (condition == null || condition.isJsonNull()) return true;
         if (!condition.isJsonObject()) return null;
         var c = condition.getAsJsonObject();
-        String type = string(c.get("condition"));
+        String type = string(c.has("type") ? c.get("type") : c.get("condition"));
         if (type.equals("minecraft:entity_properties") && "this".equals(string(c.get("entity"))) && c.has("predicate")) {
             var predicate = c.getAsJsonObject("predicate");
-            if (predicate.size() == 1 && predicate.has("predicates")) {
-                var parts = predicate.getAsJsonObject("predicates");
-                if (parts.size() == 1 && parts.has("minecraft:villager/variant"))
-                    return matchesSelector(villager.getVillagerData().type(), Registries.VILLAGER_TYPE, parts.get("minecraft:villager/variant"));
-            }
+            JsonObject parts = predicate.size() == 1
+                    ? (predicate.has("minecraft:predicates") ? predicate.getAsJsonObject("minecraft:predicates")
+                    : predicate.has("predicates") ? predicate.getAsJsonObject("predicates") : null)
+                    : null;
+            if (parts != null && parts.size() == 1 && parts.has("minecraft:villager/variant"))
+                return matchesSelector(villager.getVillagerData().type(), Registries.VILLAGER_TYPE, parts.get("minecraft:villager/variant"));
         }
         return null;
     }
