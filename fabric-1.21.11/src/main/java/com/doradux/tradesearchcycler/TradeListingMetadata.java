@@ -1,8 +1,10 @@
 package com.doradux.tradesearchcycler;
 
 import net.minecraft.tags.TagKey;
+import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.trading.MerchantOffer;
+import java.util.List;
 
 /** Metadata read from the actual vanilla listing, without generating server-world offers. */
 public interface TradeListingMetadata {
@@ -11,4 +13,5 @@ public interface TradeListingMetadata {
     default int tradeSearch$bookMax() { return Integer.MAX_VALUE; }
     default int tradeSearch$bookXp() { return 0; }
     default MerchantOffer tradeSearch$previewMap() { return null; }
+    default List<MerchantOffer> tradeSearch$previewOffers(Villager villager) { return List.of(); }
 }

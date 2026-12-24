@@ -8,7 +8,9 @@
     "KeyboardSearchMixin",
     "MerchantInteractionMixin",
     "VanillaBookListingMixin",
-    "VanillaMapListingMixin"
+    "VanillaMapListingMixin",
+    "VanillaEnchantedItemListingMixin",
+    "VanillaTippedArrowListingMixin"
   ],
   "injectors": {
     "defaultRequire": 1

@@ -104,6 +104,11 @@ final class TradeCatalog {
                                 add(out, entry(map, level, null));
                                 continue;
                             }
+                            List<MerchantOffer> previews = metadata.tradeSearch$previewOffers(villager);
+                            if (previews != null && !previews.isEmpty()) {
+                                for (var previewOffer : previews) add(out, entry(previewOffer, level, null));
+                                continue;
+                            }
                         }
                         boolean generated = false;
                         // Never call a server-side factory against a real server world: exploration maps
