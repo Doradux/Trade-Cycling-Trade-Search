@@ -1,0 +1,296 @@
+{
+  "26.3": {
+    "loader": "26.3.0.1-beta",
+    "upstream_id": "WerXmCp4",
+    "upstream_version": "1.0.23+26.3",
+    "file": "trade-cycling-neoforge-1.0.23+26.3.jar",
+    "sha512": "3bea797d639ebee1a5c730a996030927c2ad3fabf4e0924c4903bae2f0fb4f9f8c48276a3fdf95b72555ca8b6f2cd64559c9846dc953cfeca605c9c5c110f5f0",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.0.23+26.3\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nbannerFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[mixins]]\nconfig = \"trade_cycling.mixins.json\"\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[26.3.0.1-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[26.3,26.4)\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "26.2": {
+    "loader": "26.2.0.0-beta",
+    "upstream_id": "OtS3dCuM",
+    "upstream_version": "1.0.23+26.2",
+    "file": "trade-cycling-neoforge-1.0.23+26.2.jar",
+    "sha512": "6dda0ccecc498355714d739dcc6bad44b4db5fa812802157cae6727aee6a066d79987e8ac73c7e4a45fd2d46e7cc25cd7963b1f7c419ffc50fc6cfc49eda08d2",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.0.23+26.2\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[mixins]]\nconfig = \"trade_cycling.mixins.json\"\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[26.2.0.0-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[26.2,26.3)\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "26.1": {
+    "loader": "26.1.0.19-beta",
+    "upstream_id": "nPBBou4F",
+    "upstream_version": "1.0.23+26.1.2",
+    "file": "trade-cycling-neoforge-1.0.23+26.1.2.jar",
+    "sha512": "34e2759eec317b3afb7d04ff63dbe750604f39a0765d63f61458c158315054f0523ac62b3f1812d31801bb4c2aac4c617b1dce58877ddf7af04f28cbf932be34",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.0.23+26.1.2\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[mixins]]\nconfig = \"trade_cycling.mixins.json\"\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[26.1.0.1-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[26.1,26.2)\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "26.1.1": {
+    "loader": "26.1.1.15-beta",
+    "upstream_id": "nPBBou4F",
+    "upstream_version": "1.0.23+26.1.2",
+    "file": "trade-cycling-neoforge-1.0.23+26.1.2.jar",
+    "sha512": "34e2759eec317b3afb7d04ff63dbe750604f39a0765d63f61458c158315054f0523ac62b3f1812d31801bb4c2aac4c617b1dce58877ddf7af04f28cbf932be34",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.0.23+26.1.2\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[mixins]]\nconfig = \"trade_cycling.mixins.json\"\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[26.1.0.1-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[26.1,26.2)\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "26.1.2": {
+    "loader": "26.1.2.1-beta",
+    "upstream_id": "nPBBou4F",
+    "upstream_version": "1.0.23+26.1.2",
+    "file": "trade-cycling-neoforge-1.0.23+26.1.2.jar",
+    "sha512": "34e2759eec317b3afb7d04ff63dbe750604f39a0765d63f61458c158315054f0523ac62b3f1812d31801bb4c2aac4c617b1dce58877ddf7af04f28cbf932be34",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.0.23+26.1.2\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[mixins]]\nconfig = \"trade_cycling.mixins.json\"\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[26.1.0.1-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[26.1,26.2)\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "1.21.11": {
+    "loader": "21.11.48",
+    "upstream_id": "CUtsUZXZ",
+    "upstream_version": "1.21.11-1.0.23",
+    "file": "trade-cycling-neoforge-1.21.11-1.0.23.jar",
+    "sha512": "cf349f8fe8a3e060794042727f610ab488da40c287de850a38fd9054f37986fee27c851c0debf5847bac07a4e70316c2bf3c2bddc0ca4888d9f791519945bacf",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.21.11-1.0.23\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[mixins]]\nconfig = \"trade_cycling.mixins.json\"\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.11.0-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.11]\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "1.21": {
+    "loader": "21.0.167",
+    "upstream_id": "9dxmi65z",
+    "upstream_version": "1.21.1-1.0.23",
+    "file": "trade-cycling-neoforge-1.21.1-1.0.23.jar",
+    "sha512": "0a9b440da43f6946299fe69627969e5403a79a3d7b5ce8da3effde905d3acb179da4c2d86d32f2eeda33df2574cc908323c4f884e1e762956bbfd66d153a48bc",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.21.1-1.0.23\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[mixins]]\nconfig = \"trade_cycling.mixins.json\"\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.0.0-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21,1.21.1]\"\nordering = \"NONE\"\nside = \"BOTH\"\n",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "1.21.1": {
+    "loader": "21.1.268",
+    "upstream_id": "9dxmi65z",
+    "upstream_version": "1.21.1-1.0.23",
+    "file": "trade-cycling-neoforge-1.21.1-1.0.23.jar",
+    "sha512": "0a9b440da43f6946299fe69627969e5403a79a3d7b5ce8da3effde905d3acb179da4c2d86d32f2eeda33df2574cc908323c4f884e1e762956bbfd66d153a48bc",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.21.1-1.0.23\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[mixins]]\nconfig = \"trade_cycling.mixins.json\"\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.0.0-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21,1.21.1]\"\nordering = \"NONE\"\nside = \"BOTH\"\n",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "1.21.10": {
+    "loader": "21.10.64",
+    "upstream_id": "6zSB3zQa",
+    "upstream_version": "1.21.10-1.0.19",
+    "file": "trade-cycling-neoforge-1.21.10-1.0.19.jar",
+    "sha512": "16f91779d67651a6cee5986df3430c961987facddf0707a402d90c14054459c39f1776829ea33908a4460bce9becff71abf99d14170e3eea17384e847852c144",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.21.10-1.0.19\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[mixins]]\nconfig = \"trade_cycling.mixins.json\"\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.10.0-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.10]\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "1.21.9": {
+    "loader": "21.9.16-beta",
+    "upstream_id": "pNQwCy33",
+    "upstream_version": "1.21.9-1.0.19",
+    "file": "trade-cycling-neoforge-1.21.9-1.0.19.jar",
+    "sha512": "edc15b460f8f6446ab291c15562f2f283de5f449632f7984bb8d684c5399ad183c0d5477e599988d0744cdca0253437c299e1483f150d6b5f3b5d0d592cb5bc2",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.21.9-1.0.19\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[mixins]]\nconfig = \"trade_cycling.mixins.json\"\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.9.0-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.9]\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "1.21.8": {
+    "loader": "21.8.57",
+    "upstream_id": "2IIFJo94",
+    "upstream_version": "1.21.8-1.0.19",
+    "file": "trade-cycling-neoforge-1.21.8-1.0.19.jar",
+    "sha512": "8e473da216eb2d2f780bf2b975162c3bae23182b7f18c1dc9c0fd8688a124e1c130c9ada5f21b336317f3d3e7555cefff7eecfe5a108c353dcd75bdd5a115171",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.21.8-1.0.19\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.8.0-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.8]\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "1.21.7": {
+    "loader": "21.7.25-beta",
+    "upstream_id": "777RlKRd",
+    "upstream_version": "1.21.7-1.0.19",
+    "file": "trade-cycling-neoforge-1.21.7-1.0.19.jar",
+    "sha512": "3959b8582e8a66fb7b44dffd08f3245b413613344f83e74a7513bfa618f4d88fcf952382437640a82eb5cdd37b2bbbde180c94cf721f7b5e4b9c8c71f70ad344",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.21.7-1.0.19\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.7.1-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.7]\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "1.21.6": {
+    "loader": "21.6.20-beta",
+    "upstream_id": "zklxb5Ky",
+    "upstream_version": "1.21.6-1.0.19",
+    "file": "trade-cycling-neoforge-1.21.6-1.0.19.jar",
+    "sha512": "a52c9e6826f96be33163adef1e41a330ac880bf939f0b13eb0a71c5c1c7d2d4809d1e05d943dbc7a06c896d474142b1d18be0d15e6acc18f9329521e41758f16",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.21.6-1.0.19\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.6.0-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.6]\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "1.21.5": {
+    "loader": "21.5.101",
+    "upstream_id": "42CR8HM8",
+    "upstream_version": "1.21.5-1.0.18",
+    "file": "trade-cycling-neoforge-1.21.5-1.0.18.jar",
+    "sha512": "d99cea1682c8de38865a0cdfed39c4f06b4b02e8bae92e323e83be4815b51e5cdcada6457124b92a80f973cf0d41f94796aa071f3bdefcd072d1260189c839ae",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.21.5-1.0.18\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.5.0-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.5]\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "1.21.4": {
+    "loader": "21.4.161",
+    "upstream_id": "lpYl2pUx",
+    "upstream_version": "1.21.4-1.0.18",
+    "file": "trade-cycling-neoforge-1.21.4-1.0.18.jar",
+    "sha512": "93b9fbbf2afb9274afa6e184878e4d8cfceeaae352ea0459c9ff9687899b2cc033057802bbc23992474d4cf81e8c4075f6b82cbfa94bcf45fdecfe7411d7e9c2",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.21.4-1.0.18\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.4.0-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.4]\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": [
+      {
+        "version_id": null,
+        "project_id": "AhllI99f",
+        "file_name": null,
+        "dependency_type": "optional"
+      }
+    ]
+  },
+  "1.21.3": {
+    "loader": "21.3.100",
+    "upstream_id": "lUKtuuFD",
+    "upstream_version": "1.21.3-1.0.15",
+    "file": "trade-cycling-neoforge-1.21.3-1.0.15.jar",
+    "sha512": "1a795e994dfcc9a645463955b16a9c33f32f701648252b7924ec7482470c6fbde2a0a9757171cc3dce7b646d65bdf78e3fddb7e3f0d95f0c4cfabd76a7d1511b",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.21.3-1.0.15\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[21.3.0-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.21.3]\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": []
+  },
+  "1.20.6": {
+    "loader": "20.6.144",
+    "upstream_id": "iFKrxH1P",
+    "upstream_version": "1.20.6-1.0.11",
+    "file": "trade-cycling-neoforge-1.20.6-1.0.11.jar",
+    "sha512": "5b38e2397980089f30149680676d949a22da1b315ff58623052d66a1abbdbc7988dbee2c44f0fa715d10e4fecfdd80edca9d60839a697f3e3dfcc1884a380f47",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.20.6-1.0.11\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[20.6.1-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.20.6]\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": []
+  },
+  "1.20.5": {
+    "loader": "20.5.21-beta",
+    "upstream_id": "RQUb9rky",
+    "upstream_version": "1.20.5-1.0.11",
+    "file": "trade-cycling-neoforge-1.20.5-1.0.11.jar",
+    "sha512": "16fcc20b7acc8feb7c0fa0867053e928c6be41344cf73e2bcd7317801395db0f1f5942b072f12bed44d459f2865d30776df824b7cdcd94b75eb2f3beeabba4ac",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.20.5-1.0.11\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[20.5.6-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.20.5]\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": []
+  },
+  "1.20.4": {
+    "loader": "20.4.253",
+    "upstream_id": "UKkPqIR6",
+    "upstream_version": "1.20.4-1.0.11",
+    "file": "trade-cycling-neoforge-1.20.4-1.0.11.jar",
+    "sha512": "5deb20be1968e8aade4f2c527f605d0b6fea93278f7f34083074e910a517e168e8d5d3df098956c19fafce87f5f56fbcf30d9294c18badfdb293cd7aafb31c7e",
+    "upstream_metadata": "modLoader = \"javafml\"\nloaderVersion = \"*\"\nlicense = \"All rights reserved\"\nissueTrackerURL = \"https://github.com/henkelmax/trade-cycling/issues\"\n[[mods]]\nmodId = \"trade_cycling\"\nversion = \"1.20.4-1.0.11\"\ndisplayName = \"Trade Cycling\"\nupdateJSONURL = \"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndisplayURL = \"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile = \"icon.png\"\nauthors = \"Max Henkel\"\ndescription = '''The trade cycling functionality from Easy Villagers.'''\n[[dependencies.trade_cycling]]\nmodId = \"neoforge\"\ntype = \"required\"\nversionRange = \"[20.4.74-beta,)\"\nordering = \"NONE\"\nside = \"BOTH\"\n[[dependencies.trade_cycling]]\nmodId = \"minecraft\"\ntype = \"required\"\nversionRange = \"[1.20.4]\"\nordering = \"NONE\"\nside = \"BOTH\"",
+    "dependencies": []
+  },
+  "1.20.2": {
+    "loader": "20.2.93",
+    "upstream_id": "VwrTNqqM",
+    "upstream_version": "1.20.2-1.0.8",
+    "file": "trade-cycling-neoforge-1.20.2-1.0.8.jar",
+    "sha512": "2e84f78a5deb82bb8995771d61a1e1e17866927050576642754283a2e0954f34c95dfb2154b2cdaeed7360be7058dcff75edbacace9ba25780ec8dde5b6dc5ac",
+    "upstream_metadata": "modLoader=\"javafml\"\nloaderVersion=\"*\"\nlicense=\"All rights reserved\"\nissueTrackerURL=\"https://github.com/henkelmax/trade-cycling/issues\"\ndisplayURL=\"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile=\"icon.png\"\nauthors=\"Max Henkel\"\n[[mods]]\nmodId=\"trade_cycling\"\nversion=\"1.20.2-1.0.8\"\ndisplayName=\"Trade Cycling\"\nupdateJSONURL=\"https://update.maxhenkel.de/neoforge/trade_cycling\"\ndescription='''The trade cycling functionality from Easy Villagers.'''\n[[dependencies.trade_cycling]]\n    modId=\"neoforge\"\n    mandatory=true\n    versionRange=\"[20.2.0-beta,)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n[[dependencies.trade_cycling]]\n    modId=\"minecraft\"\n    mandatory=true\n    versionRange=\"[1.20.2]\"\n    ordering=\"NONE\"\n    side=\"BOTH\"",
+    "dependencies": []
+  },
+  "1.20.1": {
+    "loader": "47.1.106",
+    "upstream_id": "xLra6bEB",
+    "upstream_version": "1.20.1-1.0.7",
+    "file": "trade-cycling-forge-1.20.1-1.0.7.jar",
+    "sha512": "f5d94c75d430f02bba1739fbaaba8f2f635277c9b705cf4d29200fef113bcddd3463f76fc95dc588dee2e46dd1069496b6dda082910ce24f7d5e0e920e4c653d",
+    "upstream_metadata": "modLoader=\"javafml\"\nloaderVersion=\"[47,)\"\nlicense=\"All rights reserved\"\nissueTrackerURL=\"https://github.com/henkelmax/trade-cycling/issues\"\ndisplayURL=\"https://www.curseforge.com/minecraft/mc-mods/trade-cycling\"\nlogoFile=\"icon.png\"\nauthors=\"Max Henkel\"\n[[mods]]\nmodId=\"trade_cycling\"\nversion=\"1.20.1-1.0.7\"\ndisplayName=\"Trade Cycling\"\nupdateJSONURL=\"https://maxhenkel.de/update/trade_cycling.json\"\ndescription='''The trade cycling functionality from Easy Villagers.'''\n[[dependencies.trade_cycling]]\n    modId=\"forge\"\n    mandatory=true\n    versionRange=\"[47.0.0,)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n[[dependencies.trade_cycling]]\n    modId=\"minecraft\"\n    mandatory=true\n    versionRange=\"[1.20.1]\"\n    ordering=\"NONE\"\n    side=\"BOTH\"",
+    "dependencies": []
+  }
+}

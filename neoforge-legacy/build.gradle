@@ -1,0 +1,126 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.gradle.userdev' version '7.1.39'
+}
+group = 'com.doradux.tradesearchcycler'
+version = '1.2.1'
+def mc = providers.gradleProperty('mc').getOrElse('1.21.11')
+def targets = new groovy.json.JsonSlurper().parse(file('../docs/neoforge-targets.json'))
+def target = targets[mc]
+if (!(mc in ['1.20.2','1.20.4','1.20.5'])) throw new GradleException('Unsupported target '+mc)
+def classic = true
+def nbt = mc in ['1.20.2','1.20.4']
+if (nbt) {
+    accessTransformers { file((mc == '1.20.2' ? 'src/at/' : '../forge-nbt/src/at/') + mc + '/META-INF/accesstransformer.cfg') }
+}
+def components = mc in ['1.20.5','1.20.6']
+def patch = classic ? 0 : mc.tokenize('.')[2].toInteger()
+def catalog34 = patch in [3,4]
+def family = nbt ? 'nbt' : classic ? 'classic' : patch <= 4 ? 'catalog34' : patch == 5 ? 'catalog5' : patch <= 10 ? 'mid' : 'modern'
+base { archivesName = 'trade-cycling-enchantment-search-neoforge-' + mc }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+if (nbt) tasks.withType(JavaCompile).configureEach { options.release = 17 }
+repositories {
+    mavenCentral()
+    maven { url = 'https://api.modrinth.com/maven'; content { includeGroup 'maven.modrinth' } }
+}
+dependencies { implementation "net.neoforged:neoforge:${target.loader}"; compileOnly "maven.modrinth:qpPoAL6m:${target.upstream_id}" }
+def sharedJava = tasks.register('syncSharedJava', Sync) {
+    inputs.property 'target',mc
+    from('../src/main/java') { include '**/CycleGate.java', '**/SearchLayout.java' }
+    from('../fabric-1.20.1/src/experimental/java') { include '**/TradeRules.java' }
+    if (nbt) {
+        from('../src/main/java') { include '**/BookCatalog.java','**/MerchantContext.java','**/TradeCatalog.java','**/TradePalette.java','**/ForgeTradeListings.java' }
+        from('../fabric-legacy/src/main/java') { include '**/SearchMerchantScreen.java' }
+    } else if (classic) {
+        from('../src/main/java') { include '**/MerchantContext.java' }
+        from(components ? '../mc-1.20.5-1.20.6/src/main/java' : '../mc-1.21.1/src/main/java') { include '**/BookCatalog.java' }
+        from('../fabric-components/src/profession/java') { include '**/SearchMerchantScreen.java' }
+        from(components ? '../fabric-components/src/profession/java' : '../fabric-1.21.1/src/profession/java') {
+            include '**/TradeCatalog.java'
+            filter { line -> line.replace('if (listing instanceof TradeListingMetadata metadata) {','{')
+                .replace('metadata.tradeSearch$previewMap()', 'ForgeTradeListings.previewMap(listing)')
+                .replace('listing instanceof TradeListingMetadata metadata && metadata.tradeSearch$isVanillaBook()', 'ForgeTradeListings.isVanillaBook(listing)') }
+        }
+        from(components ? '../src/main/java' : '../fabric-1.21.1/src/profession/java') { include '**/TradePalette.java' }
+    } else if (patch == 11) {
+        from('../fabric-1.21.11/src/main/java') {
+            include '**/SearchMerchantScreen.java','**/BookCatalog.java','**/TradePalette.java','**/MerchantContext.java','**/TradeCatalog.java','**/TradeListingMetadata.java'
+            filter { line -> line.replace('if (listing instanceof TradeListingMetadata metadata) {','TradeListingMetadata metadata = ForgeTradeListings.metadata(listing); if (metadata != null) {') }
+        }
+    } else {
+        from('../fabric-1.21-mid/src/main/java') { include '**/MerchantContext.java' }
+        from('../fabric-1.21-mid/src/palette'+(patch<=5?patch:6)+'/java') { include '**/TradePalette.java' }
+        from('../fabric-1.21-mid/src/'+(patch<=5?'early':patch<=8?'mid':'late')+'/java') { include '**/SearchMerchantScreen.java' }
+        from('../fabric-1.21-mid/src/'+(catalog34?'catalog34':'catalog5')+'/java') {
+            include '**/BookCatalog.java','**/TradeCatalog.java','**/TradeListingMetadata.java'
+            filter { line -> catalog34 ? line.replace('if (listing instanceof TradeListingMetadata metadata) {','{')
+                .replace('metadata.tradeSearch$previewMap()', 'ForgeTradeListings.previewMap(listing)')
+                .replace('listing instanceof TradeListingMetadata metadata && metadata.tradeSearch$isVanillaBook()', 'ForgeTradeListings.isVanillaBook(listing)')
+                : line.replace('if (listing instanceof TradeListingMetadata metadata) {','TradeListingMetadata metadata = ForgeTradeListings.metadata(listing); if (metadata != null) {') }
+        }
+    }
+    from('../neoforge-modern/src/main/java') {
+        exclude '**/TradeSearchCycler.java'
+        if (mc == '1.20.2') exclude '**/ClientConfig.java'
+    }
+    if (mc == '1.20.2') {
+        from('../neoforge-modern/src/main/java') {
+            include '**/ClientConfig.java'
+            filter { line -> line.replace('net.neoforged.neoforge.client.gui.IConfigScreenFactory', 'net.neoforged.neoforge.client.ConfigScreenHandler')
+                .replace('container.registerConfig(', 'net.neoforged.fml.ModLoadingContext.get().registerConfig(')
+                .replace('container.registerExtensionPoint(IConfigScreenFactory.class,', 'net.neoforged.fml.ModLoadingContext.get().registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,')
+                .replace('(modContainer, parent) -> new SettingsScreen(parent));', '() -> new ConfigScreenHandler.ConfigScreenFactory((minecraft, parent) -> new SettingsScreen(parent)));') }
+        }
+        from('src/network1202/java') { include '**/PlatformCycling.java' }
+    }
+    from('../neoforge-modern/src/main/java') {
+        include '**/TradeSearchCycler.java'
+        filter { line -> line.replace('@Mod(value = TradeSearchCycler.MOD_ID, dist = Dist.CLIENT)', '@Mod(TradeSearchCycler.MOD_ID)').replace('        ClientConfig.register(container);', '        if (net.neoforged.fml.loading.FMLEnvironment.dist != Dist.CLIENT) return;\n        ClientConfig.register(container);') }
+    }
+    into layout.buildDirectory.dir('generated/shared-java')
+}
+sourceSets.main.java.srcDir(sharedJava)
+sourceSets.main.java.srcDir('src/'+family+'/java')
+// Shared platform classes copied separately to avoid duplicate modern entrypoint.
+sourceSets.main.java.srcDir('src/platform/java')
+sourceSets.main.java.srcDir('../neoforge-modern/src/oldKeys/java')
+
+sourceSets.main.java.srcDir(nbt ? 'src/oldNetwork/java' : '../neoforge-modern/src/oldNetwork/java')
+sourceSets.test.java.srcDir('../src/test/java')
+sourceSets.test.java.srcDir('../fabric-1.20.1/src/test/java')
+tasks.named('processResources', ProcessResources).configure {
+    from('../src/main/resources') { include 'assets/**','logo.png' }
+    if (nbt) from((mc == '1.20.2' ? 'src/at/' : '../forge-nbt/src/at/') + mc)
+    if (mc == '1.20.2') rename 'neoforge.mods.toml', 'mods.toml'
+    inputs.properties(version: project.version, mc: mc, loader: target.loader, tc: target.upstream_version)
+    filesMatching(['META-INF/neoforge.mods.toml','META-INF/mods.toml']) {
+        expand version: project.version, mc: mc, loader: target.loader, tc: target.upstream_version
+        filter { line -> line.replace('loaderVersion="[4,)"','loaderVersion="*"') }
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+['regressionTest':'RegressionTests','tradeRulesTest':'TradeRulesTests'].each { taskName, className ->
+    tasks.register(taskName, JavaExec) {
+        dependsOn testClasses
+        classpath = files(sourceSets.test.output, sourceSets.main.output)
+        mainClass = 'com.doradux.tradesearchcycler.' + className
+    }
+}
+tasks.named('check') { dependsOn 'regressionTest', 'tradeRulesTest' }
+tasks.named('test') { enabled = false }
+
+sourceSets {
+    neoForgeProbe {
+        java.srcDir '../qa/neoforge-legacy-probe/java'
+        resources.srcDir '../qa/neoforge-legacy-probe/resources'
+        compileClasspath += sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.runtimeClasspath
+    }
+}
+tasks.register('neoForgeProbeJar', Jar) {
+    dependsOn tasks.named('neoForgeProbeClasses')
+    from sourceSets.neoForgeProbe.output
+    archiveBaseName = 'local-neoforge-runtime-probe'
+    archiveVersion = '1.0.0'
+}

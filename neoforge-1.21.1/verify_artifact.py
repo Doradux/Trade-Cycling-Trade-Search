@@ -4,11 +4,11 @@ from zipfile import ZipFile
 import hashlib, json, struct, tomllib
 
 project = Path(__file__).resolve().parent
-jar_path = project / "build/libs/trade-cycling-enchantment-search-neoforge-1.21.1-1.2.0.jar"
+jar_path = project / "build/libs/trade-cycling-enchantment-search-neoforge-1.21.1-1.2.1.jar"
 with ZipFile(jar_path) as jar:
     metadata = tomllib.loads(jar.read("META-INF/neoforge.mods.toml").decode())
     mod = metadata["mods"][0]
-    assert mod["modId"] == "trade_search_cycler" and mod["version"] == "1.2.0"
+    assert mod["modId"] == "trade_search_cycler" and mod["version"] == "1.2.1"
     assert jar.read(mod["logoFile"]) == (project.parent / "src/main/resources/logo.png").read_bytes()
     assert json.loads(jar.read("assets/trade_search_cycler/lang/en_us.json")).keys() == json.loads(jar.read("assets/trade_search_cycler/lang/es_es.json")).keys()
     for name in jar.namelist():

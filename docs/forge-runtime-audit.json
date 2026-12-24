@@ -1,0 +1,168 @@
+{
+  "total": 27,
+  "passed": [
+    {
+      "minecraft": "1.18.2",
+      "forge": "40.3.0",
+      "sha256": "300f4a25e32fa0c5a5d8a0e7fdfe728b3d4e1995e6a6ff6cdc32cdd0faca2643",
+      "seconds": 43.5
+    },
+    {
+      "minecraft": "1.19",
+      "forge": "41.1.0",
+      "sha256": "867990d68864af4c2686d4896cd1a831035ce3dade04d5804588101b328163c4",
+      "seconds": 39.4
+    },
+    {
+      "minecraft": "1.19.1",
+      "forge": "42.0.9",
+      "sha256": "f9b329a230bcbca51ae4c31d26d1a23798bd3a6d2384deb6adf5db861bd5403b",
+      "seconds": 39.4
+    },
+    {
+      "minecraft": "1.19.2",
+      "forge": "43.5.0",
+      "sha256": "551767ff4add5f9e6123c6b4ce1712b8d86b8f923014358c01b8ac9d9dd4988a",
+      "seconds": 38.4
+    },
+    {
+      "minecraft": "1.19.3",
+      "forge": "44.1.0",
+      "sha256": "65951ee404126df062ae678d660bf5ebe3580e1498c9b6faf33215c876e3db19",
+      "seconds": 32.3
+    },
+    {
+      "minecraft": "1.19.4",
+      "forge": "45.4.0",
+      "sha256": "c1dc9c27e8ce44d0156dcb62593368cb5f8171ebb29da32c96451fa5e71f8d0e",
+      "seconds": 32.4
+    },
+    {
+      "minecraft": "1.20",
+      "forge": "46.0.14",
+      "sha256": "adf6e2efb2243df7b72abd9792395fc42d9536187b97e005acfd5cfccc9ea1d5",
+      "seconds": 40.8
+    },
+    {
+      "minecraft": "1.20.1",
+      "forge": "47.4.22",
+      "sha256": "3cd72b4b7d47ed9331d191c8b483a7beafd6b5622e54f90f430ee6c1b8bb675d",
+      "seconds": 41.7
+    },
+    {
+      "minecraft": "1.20.2",
+      "forge": "48.1.0",
+      "sha256": "1db779986ed7bff21fe5a3578f06f7f0f369f6c7ab68ef0c9b2361347ed0207b",
+      "seconds": 40.7
+    },
+    {
+      "minecraft": "1.20.4",
+      "forge": "49.2.13",
+      "sha256": "e9c66c2ae032d79adcaea6e5a59b874a06bb6d13b92fbbdb8ab662579f94e7f5",
+      "seconds": 39.8
+    },
+    {
+      "minecraft": "1.20.6",
+      "forge": "50.0.8",
+      "sha256": "409113227f8925a770d793d0aca6d6037742f3f6e8d2ce748f4781dd8358be3d",
+      "seconds": 33.5
+    },
+    {
+      "minecraft": "1.21",
+      "forge": "51.0.33",
+      "sha256": "97edc4b0a7059cf710a0d396bed638b621cdbd655c0d85f5e6b56c0c94b0d579",
+      "seconds": 33.6
+    },
+    {
+      "minecraft": "1.21.1",
+      "forge": "52.1.20",
+      "sha256": "c83f6e3c66cbb30bfa7fc86904dd13bef6e618d1b3a95d59e8b29503fc1ff49f",
+      "seconds": 33.5
+    },
+    {
+      "minecraft": "1.21.3",
+      "forge": "53.1.16",
+      "sha256": "b501d7598c093a3a0f2ecd218a85f380e0eaec1143be676c77889b6b0ae20299",
+      "seconds": 28.3
+    },
+    {
+      "minecraft": "1.21.4",
+      "forge": "54.1.22",
+      "sha256": "67e7ab18d8c6e633e90ab692b34ef6d02ae59065e0b0d5d86858ac6c43200a15",
+      "seconds": 28.2
+    },
+    {
+      "minecraft": "1.21.5",
+      "forge": "55.1.18",
+      "sha256": "18a8eb7b9015993bfabb453648e81f8805bc0b7303a295275da99168cc75bf36",
+      "seconds": 29.4
+    },
+    {
+      "minecraft": "1.21.6",
+      "forge": "56.0.9",
+      "sha256": "87310aedfdbe921201e4b88c292032e2fb43bc8aa833cc58e30d31d9141aafc2",
+      "seconds": 29.4
+    },
+    {
+      "minecraft": "1.21.7",
+      "forge": "57.0.3",
+      "sha256": "a4e14c9d6ab5339777360573d495dba92022c5b722ae151c4f35f790d55dde8c",
+      "seconds": 29.3
+    },
+    {
+      "minecraft": "1.21.8",
+      "forge": "58.1.26",
+      "sha256": "19d4867221d984566605ac4e3d98e3fd710c33f88f96fdadd10298da50ab2d21",
+      "seconds": 29.3
+    },
+    {
+      "minecraft": "1.21.9",
+      "forge": "59.0.5",
+      "sha256": "80e4991e8b7e0cbf75a1101cb04ff37bda9a515f4d917034dac284bca4cb5b51",
+      "seconds": 29.3
+    },
+    {
+      "minecraft": "1.21.10",
+      "forge": "60.1.18",
+      "sha256": "a064f633b62e7eb36071b78e00a87c4e900123af4224859a409ccc7cb32e8cd3",
+      "seconds": 30.4
+    },
+    {
+      "minecraft": "1.21.11",
+      "forge": "61.2.4",
+      "sha256": "71492090752383263eca09a1181cdad1d0340d290fa40aeee8a3d28a68338df0",
+      "seconds": 30.0
+    },
+    {
+      "minecraft": "26.1",
+      "forge": "62.0.9",
+      "sha256": "632ce96836f8da7c2e6882dd4d09d7f8eed786d75c5f30c01f5f034853cee45d",
+      "seconds": 27.0
+    },
+    {
+      "minecraft": "26.1.1",
+      "forge": "63.0.2",
+      "sha256": "5885deba3890b4ef19e5de846025fefddc3ac192a175a052e30d3e02331299e9",
+      "seconds": 27.0
+    },
+    {
+      "minecraft": "26.1.2",
+      "forge": "64.1.5",
+      "sha256": "815533c650b08b21d08957ec77912f27646d746a1063e2595d1259418db932a3",
+      "seconds": 27.0
+    },
+    {
+      "minecraft": "26.2",
+      "forge": "65.1.5",
+      "sha256": "5623e3652ca8c0646e6014fb543d1a2d340ee51c0086df2dc9ac3830ed942363",
+      "seconds": 27.5
+    },
+    {
+      "minecraft": "26.3",
+      "forge": "66.1.9",
+      "sha256": "248e032f36dc9ad914f3db99b5acb406a8055ecb143f1783840cd3d6d0c02d72",
+      "seconds": 28.5
+    }
+  ],
+  "pending": []
+}
