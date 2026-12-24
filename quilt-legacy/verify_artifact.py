@@ -7,7 +7,7 @@ UPSTREAM={'1.20.1':'9Vwmj6aI','1.20.2':'zwealt1L','1.20.4':'fmvZUa2M'}
 PROJECT=Path(__file__).resolve().parent
 REPO=PROJECT.parent
 ROOT=REPO.parent
-VERSION='1.2.1-quilt'
+VERSION='1.2.1'
 jar_path=PROJECT/'build/libs'/f'trade-cycling-enchantment-search-quilt-{MC}-{VERSION}.jar'
 def digest(path,algorithm='sha256'):return hashlib.new(algorithm,path.read_bytes()).hexdigest()
 with ZipFile(jar_path) as jar:
