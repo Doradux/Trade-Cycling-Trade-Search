@@ -31,7 +31,7 @@ public final class ClientConfig {
     }
 
     public static boolean enabled() { return Boolean.parseBoolean(PROPERTIES.getProperty("enabled", "true")); }
-    static boolean startCollapsed() { return Boolean.parseBoolean(PROPERTIES.getProperty("startCollapsed", "false")); }
+    static boolean startCollapsed() { return Boolean.parseBoolean(PROPERTIES.getProperty("startCollapsed", "true")); }
 
     private static boolean save(boolean enabled, boolean collapsed) {
         var next = new Properties();

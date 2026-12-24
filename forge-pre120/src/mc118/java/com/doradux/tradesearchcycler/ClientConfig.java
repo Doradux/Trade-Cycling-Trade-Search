@@ -21,7 +21,7 @@ final class ClientConfig {
         ENABLED = builder.comment("Enable the enchantment search GUI in villager trading.")
                 .define("enabled", true);
         START_COLLAPSED = builder.comment("Start with only the expand button visible.")
-                .define("startCollapsed", false);
+                .define("startCollapsed", true);
         SPEC = builder.build();
     }
 
@@ -32,7 +32,7 @@ final class ClientConfig {
     }
 
     static boolean enabled() { return !SPEC.isLoaded() || ENABLED.get(); }
-    static boolean startCollapsed() { return SPEC.isLoaded() && START_COLLAPSED.get(); }
+    static boolean startCollapsed() { return !SPEC.isLoaded() || START_COLLAPSED.get(); }
 
     private static Component tr(String key, Object... args) {
         return new net.minecraft.network.chat.TranslatableComponent("trade_search_cycler.config." + key, args);
